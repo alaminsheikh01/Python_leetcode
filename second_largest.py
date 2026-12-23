@@ -10,10 +10,8 @@ largest = None;
 second_largest = None;
 
 for num in numbers:
-    print("numbers:",num)
     
     if largest is None or num > largest:
-        second_largest = largest
         largest = num;
         
     elif num != largest and (
